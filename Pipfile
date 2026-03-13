@@ -1,0 +1,28 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "*"
+uvicorn = {extras = ["standard"], version = "*"}
+pydantic = "*"
+pydantic-settings = "*"
+aiosqlite = "*"
+sqlite-vec = "*"
+loguru = "*"
+httpx = "*"
+python-multipart = "*"
+docling = "*"
+llama-index-core = "*"
+mcp = "*"
+numpy = "<2"
+
+[dev-packages]
+pytest = "*"
+pytest-asyncio = "*"
+pytest-cov = "*"
+httpx = "*"
+
+[requires]
+python_version = "3.12"

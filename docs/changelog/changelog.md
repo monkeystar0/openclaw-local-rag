@@ -1,0 +1,16 @@
+# Changelog
+
+- [Added]: Initial project scaffold with Pipenv, config, .env.example, .gitignore (Jakk-straker, 2026-03-03)
+- [Added]: SQLite database layer with sqlite-vec + FTS5 virtual tables, full CRUD for collections/documents/chunks, hybrid search support with brute-force fallback (Jakk-straker, 2026-03-03)
+- [Added]: Embedding manager supporting Ollama, OpenAI, and OpenAI-compatible providers with fallback chains and dimension detection (Jakk-straker, 2026-03-03)
+- [Added]: Document processor using Docling for PDF/DOCX/PPTX/XLSX/HTML/MD/CSV/TXT conversion with plain-text fallback (Jakk-straker, 2026-03-03)
+- [Added]: Chunking engine with sentence, semantic, code, and row-based strategies plus per-file-type defaults (Jakk-straker, 2026-03-03)
+- [Added]: Hybrid query engine combining sqlite-vec vector search with FTS5 keyword search via Reciprocal Rank Fusion (Jakk-straker, 2026-03-03)
+- [Added]: Indexing service orchestrating the full pipeline: process -> chunk -> embed -> store (Jakk-straker, 2026-03-03)
+- [Added]: FastAPI backend with Collections CRUD, Documents upload/manage, Search endpoints, and health check (Jakk-straker, 2026-03-03)
+- [Added]: Python MCP server for OpenClaw integration exposing search_rag, list_rag_collections, and get_rag_document_info tools over stdio (Jakk-straker, 2026-03-03)
+- [Added]: OpenClaw config backup (openclaw.json.backup.pre-local-rag) and integration documentation (Jakk-straker, 2026-03-03)
+- [Added]: Vue.js 3 frontend with dark-first UI, dashboard stats, collections management with create/edit/delete/toggle, document upload with drag-and-drop, and hybrid search interface (Jakk-straker, 2026-03-03)
+- [Added]: Dockerfile (multi-stage) and docker-compose.yml with Ollama service for containerized deployment (Jakk-straker, 2026-03-03)
+- [Added]: Full documentation: architecture, API reference, OpenClaw integration guide, and README (Jakk-straker, 2026-03-03)
+- [Added]: 59 passing tests covering database, chunker, processor, API collections/documents/search, and MCP server (Jakk-straker, 2026-03-03)
